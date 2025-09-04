@@ -1,0 +1,83 @@
+*{
+    margin:0;
+    padding: 0;
+    box-sizing: border-box;
+}
+li{
+    list-style-type:none;  
+}
+a{
+    text-decoration: none;
+    color: white;    
+}
+
+.navbar{
+    /*background-color: rgb(179, 148, 109);*/
+    display: flex;
+    justify-content: space-around;
+    padding: 2px;
+    align-items: center;
+    position: sticky;
+    top:0;
+    z-index: 1;
+}
+
+.navbar ul{
+    display:flex;
+    gap:10px;
+    
+}
+
+.navbar .right{
+    color: white;
+}
+
+.first-section{
+    /*background:linear-gradient(to bottom, rgba(92, 77, 66, 0.8) 0%, rgba(92, 77, 66, 0.8) 100%) , url(../bg-masthead.jpg);*/
+    background-size: 100% ;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+}
+.first-section button{
+    width: fit-content;
+    padding: 3px;
+    
+}
+.first-section .section{
+  position: absolute;
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+  align-items: center;
+  width: 50%;
+  color: white;
+}
+.first-section h2{
+    font-weight: 500px;
+    font-size: 50px;
+    text-align: center;
+}
+.first-section p{
+    font-weight: 100px;
+    text-align: center;
+    margin-top: 10px;
+}
+
+.first-section button{
+    text-align: center;
+    margin-top: 10px;
+    color: white;
+    background-color:  rgb(255, 174, 0);
+    border-radius: 50px;
+    padding: 20px;
+    border: none;
+}
+
+body{
+    background:linear-gradient(to bottom, rgba(92, 77, 66, 0.8) 0%, rgba(92, 77, 66, 0.8) 100%) , url(../bg-masthead.jpg);
+     background-size: 100% ;
+    height: 100vh;
+}
